@@ -1,0 +1,24 @@
+{
+  "name": "task-manager-pwa",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "svelte": "^5.0.0",
+    "svelte-dnd-action": "^0.6.6",
+    "idb": "^7.1.1"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^3.0.0",
+    "svelte": "^5.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "svelte-check": "^3.6.0"
+  },
+  "files": ["src", "package.json", "vite.config.js", "svelte.config.js", "tsconfig.json", "manifest.json"]
+}
