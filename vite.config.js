@@ -1,5 +1,9 @@
 import { defineConfig } from 'vite';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
+import { fileURLToPath } from 'url';
+import path from 'path';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   plugins: [svelte()],
@@ -10,10 +14,10 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '$components': '/root/repos/task-manager-pwa/src/components',
-      '$stores': '/root/repos/task-manager-pwa/src/stores',
-      '$types': '/root/repos/task-manager-pwa/src/types',
-      '$lib': '/root/repos/task-manager-pwa/src/lib'
+      '$components': path.resolve(__dirname, './src/components'),
+      '$stores': path.resolve(__dirname, './src/stores'),
+      '$types': path.resolve(__dirname, './src/types'),
+      '$lib': path.resolve(__dirname, './src/lib')
     }
   }
 });
